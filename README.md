@@ -33,9 +33,11 @@ These are then unzipped, and `HTMLevator` and `Editoria Typescript` are moved in
 For these scripts to work properly, `.docx` files _must_ be placed inside an additional folder in the `to_convert` folder. These scripts were meant to convert many books at a time, so they look for _directories_ inside the `to_convert` directory that contain one or more `.docx` files:
 
 For example, these scripts will find and convert this .docx:
+
 `to_convert/alex/alexs_book_file.docx`
 
 But if the `.docx` is placed directly in the `to_convert` directory, without being nested in another directory inside `to_convert`, it won't be converted. This will _not_ be converted:
+
 `to_convert/alexs_book_file.docx`
 
 ## 4. Create an unzipped copy of the `.docx` files

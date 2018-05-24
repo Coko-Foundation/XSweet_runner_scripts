@@ -1,5 +1,4 @@
-xsweet_script_path = Dir.glob("XSweet*").pop
-puts xsweet_script_path
+xsweet_script_path = Dir.glob("XSweet-*").pop
 
 rootDir = Dir.getwd
 convertDir = rootDir + "/to_convert"

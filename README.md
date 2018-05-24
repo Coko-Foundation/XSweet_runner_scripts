@@ -10,9 +10,9 @@ These scripts assume you have an Unix-like environment and Ruby installed (no sp
 
 Clone this repo and `cd` into it:
 
-`git clone https://gitlab.coko.foundation/XSweet/XSweet_scripts`
+`git clone https://gitlab.coko.foundation/XSweet/XSweet_runner_scripts`
 
-`cd XSweet_scripts`
+`cd XSweet_runner_scripts`
 
 ## 2. Download the latest XSweet `master` branches
 

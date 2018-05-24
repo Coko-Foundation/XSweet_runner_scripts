@@ -43,7 +43,6 @@ UCPMAP="../applications/htmlevator/applications/ucp-cleanup/ucp-mappings.xsl"
 
 
 SPLITONBR="../applications/typescript/p-split-around-br.xsl"
-EDITORIANOTES="../applications/typescript/editoria-notes.xsl"
 EDITORIABASIC="../applications/typescript/editoria-basic.xsl"
 EDITORIAREDUCE="../applications/typescript/editoria-reduce.xsl"
 
@@ -103,14 +102,14 @@ echo Made $DOCNAME-11UCPMAPPED.xhtml
 $saxonHE -xsl:$SPLITONBR -s:../outputs/$BOOKNAME/$DOCNAME-11UCPMAPPED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-12SPLITONBR.xhtml
 echo Made $DOCNAME-12SPLITONBR.xhtml
 
-$saxonHE -xsl:$EDITORIANOTES -s:../outputs/$BOOKNAME/$DOCNAME-12SPLITONBR.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-13EDITORIANOTES.xhtml
-echo Made $DOCNAME-13EDITORIANOTES.xhtml
+# $saxonHE -xsl:$EDITORIANOTES -s:../outputs/$BOOKNAME/$DOCNAME-12SPLITONBR.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-13EDITORIANOTES.xhtml
+# echo Made $DOCNAME-13EDITORIANOTES.xhtml
 
-$saxonHE -xsl:$EDITORIABASIC -s:../outputs/$BOOKNAME/$DOCNAME-13EDITORIANOTES.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-14EDITORIABASIC.xhtml
-echo Made $DOCNAME-14EDITORIABASIC.xhtml
+$saxonHE -xsl:$EDITORIABASIC -s:../outputs/$BOOKNAME/$DOCNAME-12SPLITONBR.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-13EDITORIABASIC.xhtml
+echo Made $DOCNAME-13EDITORIABASIC.xhtml
 
-$saxonHE -xsl:$EDITORIAREDUCE -s:../outputs/$BOOKNAME/$DOCNAME-14EDITORIABASIC.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-15EDITORIAREDUCE.html
-echo Made $DOCNAME-15EDITORIAREDUCE.html
+$saxonHE -xsl:$EDITORIAREDUCE -s:../outputs/$BOOKNAME/$DOCNAME-13EDITORIABASIC.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-14EDITORIAREDUCE.html
+echo Made $DOCNAME-14EDITORIAREDUCE.html
 
-$saxonHE -xsl:$XMLTOHTML5 -s:../outputs/$BOOKNAME/$DOCNAME-15EDITORIAREDUCE.html -o:../outputs/$BOOKNAME/$DOCNAME-16HTML5.html
-echo Made $DOCNAME-16HTML5.html
+$saxonHE -xsl:$XMLTOHTML5 -s:../outputs/$BOOKNAME/$DOCNAME-14EDITORIAREDUCE.html -o:../outputs/$BOOKNAME/$DOCNAME-15HTML5.html
+echo Made $DOCNAME-15HTML5.html

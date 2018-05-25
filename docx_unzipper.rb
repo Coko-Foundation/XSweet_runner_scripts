@@ -1,4 +1,4 @@
-require 'FileUtils'
+require 'fileutils'
 
 # dir = '/Users/atheg/Desktop/crawler/to_convert'
 convertDir = Dir.getwd + "/to_convert"

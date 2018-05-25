@@ -5,6 +5,8 @@ These ruby and bash scripts are designed to allow you to run the XSweet suite of
 ## Requirements
 
 These scripts assume you have an Unix-like environment and Ruby installed (no specific version requirements have been tested)
+You will also need to make sure you have the following gems:
+`gem install file-utils httparty os`
 
 ## 1. Clone the repo
 

@@ -1,5 +1,5 @@
 require 'httparty'
-require 'FileUtils'
+require 'fileutils'
 
 new_file_xsweet = File.join(Dir.pwd, "xsweet.zip")
 new_file_typescript = File.join(Dir.pwd, "typescript.zip")
@@ -17,6 +17,7 @@ downloaded_file = File.new(new_file_htmlevator, "w")
 downloaded_file.write(HTTParty.get("https://gitlab.coko.foundation/XSweet/HTMLevator/repository/archive.zip?ref=master").body)
 downloaded_file.close
 
+# on linux change open to xdg-open
 %x`open #{new_file_xsweet}`
 sleep(1)
 %x`open #{new_file_typescript}`

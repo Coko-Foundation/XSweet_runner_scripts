@@ -1,0 +1,4 @@
+# Ignore subdirectories in to_convert folder. (Keep tracking README.MD)
+to_convert/*
+# Ignore download/build folder
+XSweet-master-*/

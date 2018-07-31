@@ -1,3 +1,5 @@
+#!/usr/bin/env ruby
+
 puts "Unzipping docs..."
 
 require 'fileutils'

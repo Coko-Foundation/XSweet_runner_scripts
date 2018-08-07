@@ -70,6 +70,8 @@ runs the conversion chain (as specified in the `execute_chain.sh` file) on every
 * The first step specified by the `execute_chain.sh` script uses the `.docx` file's `document.xml` sheet (and other data files from the Word file) as its input.
 * With a few exceptions, each step outputs a new file, and the next step uses the previous output as its input.
 
+> You can run step 4 and 5 in one hit with [`xsweet_unzip-n-run.rb`](xsweet_unzip-n-run.rb) please note that this script will overwrite existing files WITHOUT prompting.
+
 ## Important notes
 
 These scripts were built for rapid development and testing of XSweet, and as such, there are some important gotchas to be aware of:

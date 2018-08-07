@@ -72,6 +72,8 @@ runs the conversion chain (as specified in the `execute_chain.sh` file) on every
 
 > You can run step 4 and 5 in one hit with [`xsweet_unzip-n-run.rb`](xsweet_unzip-n-run.rb) please note that this script will overwrite existing files WITHOUT prompting.
 
+`ruby xsweet_unzip-n-run.rb` is a script that will unzip the files and then run the conversions in one step. It will overwrite any previously unzipped .docx files without confirmation. 
+
 ## Important notes
 
 These scripts were built for rapid development and testing of XSweet, and as such, there are some important gotchas to be aware of:

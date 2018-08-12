@@ -15,7 +15,7 @@ DOCNAME=$3
 # and even loop over file sets.)
 
 # Note Saxon is included with this distribution, qv for license.
-saxonHE="java -jar ../lib/SaxonHE9-8-0-1J/saxon9he.jar"  # SaxonHE (XSLT 2.0 processor)
+saxonHE="java -jar ../lib/SaxonHE9-8-0-1J/saxon9he.jar"  # SaxonHE (XSLT 3.0 processor)
 
 # EXTRACTION
 EXTRACT="../applications/docx-extract/docx-html-extract.xsl"                       # "Extraction" stylesheet

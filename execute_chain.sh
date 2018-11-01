@@ -35,6 +35,7 @@ HEADERCHOOSEANDPROMOTE="../applications/htmlevator/applications/header-promote/h
 DIGESTPARA="../applications/htmlevator/applications/header-promote/digest-paragraphs.xsl"
 MAKEHEADERXSLT="../applications/htmlevator/applications/header-promote/make-header-escalator-xslt.xsl"
 
+MATH="../applications/math/xsweet_tei_omml2mml.xsl"
 FINALRINSE="../applications/html-polish/final-rinse.xsl"
 
 # TYPESCRIPT
@@ -88,28 +89,30 @@ echo Made $DOCNAME-8HEADERSPROMOTED.xhtml
 # $saxonHE -xsl:$HEADERXSL -s:../outputs/$BOOKNAME/$DOCNAME-7PROMOTELISTS.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-10CLASSICHEADERSPROMOTED.xhtml
 # echo Made $DOCNAME-10CLASSICHEADERSPROMOTED.xhtml
 
+$saxonHE -xsl:$MATH -s:../outputs/$BOOKNAME/$DOCNAME-8HEADERSPROMOTED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-9MATH.xhtml
+echo Made $DOCNAME-9MATH.xhtml
 
-$saxonHE -xsl:$FINALRINSE -s:../outputs/$BOOKNAME/$DOCNAME-8HEADERSPROMOTED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-9RINSED.xhtml
-echo Made $DOCNAME-9RINSED.xhtml
+$saxonHE -xsl:$FINALRINSE -s:../outputs/$BOOKNAME/$DOCNAME-9MATH.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-10RINSED.xhtml
+echo Made $DOCNAME-10RINSED.xhtml
 
-$saxonHE -xsl:$UCPTEXT -s:../outputs/$BOOKNAME/$DOCNAME-9RINSED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-10UCPTEXTED.xhtml
-echo Made $DOCNAME-10UCPTEXTED.xhtml
+$saxonHE -xsl:$UCPTEXT -s:../outputs/$BOOKNAME/$DOCNAME-10RINSED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-11UCPTEXTED.xhtml
+echo Made $DOCNAME-11UCPTEXTED.xhtml
 
-$saxonHE -xsl:$UCPMAP -s:../outputs/$BOOKNAME/$DOCNAME-10UCPTEXTED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-11UCPMAPPED.xhtml
-echo Made $DOCNAME-11UCPMAPPED.xhtml
+$saxonHE -xsl:$UCPMAP -s:../outputs/$BOOKNAME/$DOCNAME-11UCPTEXTED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-12UCPMAPPED.xhtml
+echo Made $DOCNAME-12UCPMAPPED.xhtml
 
 
-$saxonHE -xsl:$SPLITONBR -s:../outputs/$BOOKNAME/$DOCNAME-11UCPMAPPED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-12SPLITONBR.xhtml
-echo Made $DOCNAME-12SPLITONBR.xhtml
+$saxonHE -xsl:$SPLITONBR -s:../outputs/$BOOKNAME/$DOCNAME-12UCPMAPPED.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-13SPLITONBR.xhtml
+echo Made $DOCNAME-13SPLITONBR.xhtml
 
-# $saxonHE -xsl:$EDITORIANOTES -s:../outputs/$BOOKNAME/$DOCNAME-12SPLITONBR.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-13EDITORIANOTES.xhtml
+# $saxonHE -xsl:$EDITORIANOTES -s:../outputs/$BOOKNAME/$DOCNAME-13SPLITONBR.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-13EDITORIANOTES.xhtml
 # echo Made $DOCNAME-13EDITORIANOTES.xhtml
 
-$saxonHE -xsl:$EDITORIABASIC -s:../outputs/$BOOKNAME/$DOCNAME-12SPLITONBR.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-13EDITORIABASIC.xhtml
-echo Made $DOCNAME-13EDITORIABASIC.xhtml
+$saxonHE -xsl:$EDITORIABASIC -s:../outputs/$BOOKNAME/$DOCNAME-13SPLITONBR.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-14EDITORIABASIC.xhtml
+echo Made $DOCNAME-14EDITORIABASIC.xhtml
 
-$saxonHE -xsl:$EDITORIAREDUCE -s:../outputs/$BOOKNAME/$DOCNAME-13EDITORIABASIC.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-14EDITORIAREDUCE.html
-echo Made $DOCNAME-14EDITORIAREDUCE.html
+$saxonHE -xsl:$EDITORIAREDUCE -s:../outputs/$BOOKNAME/$DOCNAME-14EDITORIABASIC.xhtml -o:../outputs/$BOOKNAME/$DOCNAME-15EDITORIAREDUCE.html
+echo Made $DOCNAME-15EDITORIAREDUCE.html
 
-$saxonHE -xsl:$XMLTOHTML5 -s:../outputs/$BOOKNAME/$DOCNAME-14EDITORIAREDUCE.html -o:../outputs/$BOOKNAME/$DOCNAME-15HTML5.html
-echo Made $DOCNAME-15HTML5.html
+$saxonHE -xsl:$XMLTOHTML5 -s:../outputs/$BOOKNAME/$DOCNAME-15EDITORIAREDUCE.html -o:../outputs/$BOOKNAME/$DOCNAME-16HTML5.html
+echo Made $DOCNAME-16HTML5.html

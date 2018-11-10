@@ -39,7 +39,7 @@ MATH="../applications/math/xsweet_tei_omml2mml.xsl"
 FINALRINSE="../applications/html-polish/final-rinse.xsl"
 
 # TYPESCRIPT
-UCPTEXT="../applications/htmlevator/applications/ucp-cleanup/ucp-text-macros.xsl"
+UCPTEXT="../applications/htmlevator/applications/ucp-cleanup/ucp-text-macros-new.xsl"
 UCPMAP="../applications/htmlevator/applications/ucp-cleanup/ucp-mappings.xsl"
 
 

@@ -30,10 +30,11 @@ LINKS="../applications/htmlevator/applications/hyperlink-inferencer/hyperlink-in
 
 # REBUILDS LISTS FROM WORD AS HTML
 PROMOTELISTS="../applications/list-promote/PROMOTE-lists.xsl"
-  # RUNS `mark-lists`, THEN `itemize-lists`
+  # RUNS `mark-lists.xsl`, THEN `itemize-lists.xsl`
 
 # DETECTS PLAIN-TEXT NUMBERED LISTS
 DETECTLISTS="../applications/htmlevator/applications/list-detect/DETECT-ITEMIZE-LISTS.xsl"
+  # RUNS `detect-numbered-lists.xsl`, THEN `itemize-detected-lists.xsl`, THEN `scrub-literal-numbering-lists.xsl`
 
 # HEADER PROMOTION BY OUTLINE LEVEL OR DISPLAY ATTRIBUTES
 HEADERCHOOSEANDPROMOTE="../applications/htmlevator/applications/header-promote/header-promotion-CHOOSE.xsl"

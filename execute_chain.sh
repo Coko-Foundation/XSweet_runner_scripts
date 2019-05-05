@@ -15,7 +15,7 @@ BOOKNAME=$2
 DOCNAME=$3
 
 # Note Saxon is included with this distribution, qv for license.
-saxonHE="java -jar ../lib/SaxonHE9-8-0-1J/saxon9he.jar"  # SaxonHE (XSLT 3.0 processor)
+saxonHE="java -jar ../lib/SaxonHE9-9-1-1J/saxon9he.jar"  # SaxonHE (XSLT 3.0 processor)
 
 # INITIAL EXTRACTION
 EXTRACT="../applications/docx-extract/docx-html-extract.xsl"

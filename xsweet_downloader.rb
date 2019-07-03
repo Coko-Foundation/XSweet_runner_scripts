@@ -51,6 +51,7 @@ puts htmlevator_name
 %x`mkdir #{xsweet_name}/scripts`
 
 %x`mv ./execute_chain.sh #{xsweet_name}/scripts`
+%x`mv ./execute_chain_production.sh #{xsweet_name}/scripts`
 
 FileUtils.rm "xsweet.zip"
 FileUtils.rm "typescript.zip"

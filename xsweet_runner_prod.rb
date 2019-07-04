@@ -1,3 +1,4 @@
+# starting = Time.now
 xsweet_script_path = Dir.glob("XSweet-*").pop
 
 rootDir = Dir.getwd
@@ -37,3 +38,6 @@ book_list.each do |book|
 
   puts "done with #{book}"
 end
+# ending = Time.now
+# elapsed = ending - starting
+# puts elapsed

@@ -19,7 +19,7 @@ book_list.each do |book|
     zip_name_ext = zip_name_no_ext + ".zip"
 
     FileUtils.cp(no_space, zip_name_ext)
-
+    sleep(1)
     # %x`open #{zip_name_ext}`
 
     %x`unzip #{zip_name_ext} -d #{zip_name_no_ext}`

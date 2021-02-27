@@ -8,7 +8,8 @@ def execute_chain(rootPath, actualBookName, bookChapter)
   end
 
   # Note Saxon is included with this distribution, qv for license.
-  saxonHE="java -jar ../lib/SaxonHE9-9-1-1J/saxon9he.jar"  # SaxonHE (XSLT 3.0 processor)
+  # saxonHE="java -jar ../lib/SaxonHE9-9-1-1J/saxon9he.jar"  # SaxonHE (XSLT 3.0 processor) retired in favor of 1.3
+  saxonHE="java -jar ../lib/SaxonHE10-3J/saxon-he-10.3.jar"  # SaxonHE (XSLT 3.0 processor)
   # INITIAL EXTRACTION
   extract="../applications/docx-extract/docx-html-extract.xsl"
   # RUNS `docx-table-extract.xsl`

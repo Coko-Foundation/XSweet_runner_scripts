@@ -8,11 +8,11 @@ new_file_htmlevator = File.join(Dir.pwd, "htmlevator.zip")
 
 #changed the file mode 'w' to 'wb', windows only supports wb
 downloaded_file = File.new(new_file_xsweet, "wb")
-downloaded_file.write(HTTParty.get("https://gitlab.coko.foundation/XSweet/XSweet/repository/archive.zip?ref=master").body)
+downloaded_file.write(HTTParty.get("https://gitlab.coko.foundation/XSweet/XSweet/repository/archive.zip?ref=wax2").body)
 downloaded_file.close
 
 downloaded_file = File.new(new_file_typescript, "wb")
-downloaded_file.write(HTTParty.get("https://gitlab.coko.foundation/XSweet/editoria_typescript/repository/archive.zip?ref=master").body)
+downloaded_file.write(HTTParty.get("https://gitlab.coko.foundation/XSweet/editoria_typescript/repository/archive.zip?ref=wax2").body)
 downloaded_file.close
 
 downloaded_file = File.new(new_file_htmlevator, "wb")

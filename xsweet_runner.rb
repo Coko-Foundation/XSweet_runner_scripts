@@ -136,7 +136,6 @@ book_list.each do |book|
     file_list << File.split(file_path).last
   end
 
-  newDir = rootDir + "/#{xsweet_script_path}/scripts"
   newDir = build_path(rootDir,xsweet_script_path,'scripts')
 
   Dir.chdir newDir
